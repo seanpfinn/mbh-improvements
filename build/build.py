@@ -17,10 +17,10 @@ gal=[('gallery/plumbing.jpg','The owner in a basement pit at the water meter, gi
 ('gallery/RedOakBookShelves-Custommade.jpg','Custom red oak bookshelves with glass doors in a study','Woodwork','Red oak',False),
 ('gallery/herreria.jpg','Two workers installing a black iron railing at a brick house stoop','Iron work','Stoop rail',False),
 ('gallery/Skyligth.jpg','A worker framing a large glass skylight over a rooftop room','Roof','Skylight',False),
-('gallery/IMG_20221212_162053398.jpg','Two workers laying a new wood floor in an attic room','Floors','Attic',False)]
+('images/IMG_20221212_162053398.jpg','Two workers laying a new wood floor in an attic room','Floors','Attic',False)]
 gh=''
 for i,(p,alt,a,b,big) in enumerate(gal):
-    w,h=(456,668) if 'IMG_20231101' in p else (1440,1080)
+    w,h=(456,668) if 'IMG_20231101' in p else (449,337) if 'IMG_20221212' in p else (505,379) if 'Electromechanic' in p else (1440,1080)
     gh+=f'   <figure class="sheet{" big" if big else ""}"><div class="ph"><img src="{G}{p}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{html.escape(alt)}"></div><figcaption><span>{a} · {b}</span><b>M-{i+2:02d}</b></figcaption></figure>\n'
 svc=[
 ('heat','1','No heat','Steam &amp; hydronic','Heating, done by a mechanic.','Steam systems repaired, serviced and installed, plus the boilers, hot water tanks and controls that run them.',

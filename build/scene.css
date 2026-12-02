@@ -1,0 +1,16 @@
+.scene{display:block;width:100%;height:auto}
+.scene .ln{stroke:#d6e8ff;stroke-width:1.5}
+.scene .ln-w{stroke-width:2}
+.scene .ln-t{stroke-width:1;stroke:rgba(214,232,255,.75)}
+.scene .ln-g{stroke-width:1.2;stroke:rgba(214,232,255,.6)}
+.scene .ln-d{stroke:rgba(214,232,255,.55);stroke-width:4}
+.scene .ln-new{stroke:#ffb4a3;stroke-width:2.2;stroke-dasharray:1 1}
+.scene .flow{stroke-width:4.2}
+.scene .flow-steam{stroke:#ff7a45}
+.scene .flow-water{stroke:#5ec2ff}
+.scene .sc-lab{font:500 9px "IBM Plex Mono",monospace;letter-spacing:.1em;fill:rgba(214,232,255,.7)}
+.scene .sc-new{fill:#ffb4a3}
+.scene .sc-num{font:700 13px "Public Sans",sans-serif;fill:#fff}
+.scene .tb-t{font:500 9.5px "IBM Plex Mono",monospace;fill:#fff;letter-spacing:.06em}
+.scene .tb-s{font:400 8.5px "IBM Plex Mono",monospace;fill:rgba(214,232,255,.8);letter-spacing:.06em}
+.scene .tb-big{font:400 16px "Patua One",serif;fill:#fff}
